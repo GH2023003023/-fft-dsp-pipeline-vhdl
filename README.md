@@ -1,1 +1,1 @@
-# -fft-dsp-pipeline-vhdl
+# fft-dsp-pipeline-vhdl
